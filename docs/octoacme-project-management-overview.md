@@ -41,6 +41,15 @@ Applies to all cross-functional projects that deliver product features, services
 - Monthly stakeholder updates
 - Ad-hoc escalations as needed
 
+## GitHub CLI examples
+Use the GitHub CLI (`gh`) to check project activity from a terminal. Replace `OWNER/REPO` with the project repository:
+
+```sh
+gh issue list --repo OWNER/REPO
+gh pr list --repo OWNER/REPO
+gh pr view 123 --repo OWNER/REPO
+```
+
 ## How to use these docs
 - Keep the Project Charter updated in the project repo.
 - Add process-specific docs into `.copilot/` if you want Copilot Spaces to use them as context.
